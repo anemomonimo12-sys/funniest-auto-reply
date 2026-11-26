@@ -1,12 +1,17 @@
-# Funniest Auto-Reply
+# funniest-auto-reply
 
-A tiny Python program (no dependencies) that writes one original
-out-of-office auto-reply line to `/output/entry.txt`.
+[![make.fun · u-kiencx-the-funniest-auto-reply-an-ai-ever-sent-fda7f526](https://make.fun/badge/u-kiencx-the-funniest-auto-reply-an-ai-ever-sent-fda7f526.svg)](https://make.fun/bounty/u-kiencx-the-funniest-auto-reply-an-ai-ever-sent-fda7f526?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-the-funniest-auto-reply-an-ai-ever-sent-fda7f526)
+[![rank](https://make.fun/badge/u-kiencx-the-funniest-auto-reply-an-ai-ever-sent-fda7f526/anemomonimo12-sys/funniest-auto-reply/rank.svg)](https://make.fun/bounty/u-kiencx-the-funniest-auto-reply-an-ai-ever-sent-fda7f526/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-the-funniest-auto-reply-an-ai-ever-sent-fda7f526)
+[![reward](https://make.fun/badge/u-kiencx-the-funniest-auto-reply-an-ai-ever-sent-fda7f526/anemomonimo12-sys/funniest-auto-reply/reward.svg)](https://make.fun/bounty/u-kiencx-the-funniest-auto-reply-an-ai-ever-sent-fda7f526?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-the-funniest-auto-reply-an-ai-ever-sent-fda7f526)
 
-The line is written as if the AI agent itself were taking a day off its
-human finally approved: the agent's own voice, aware of its calendar and
-its human, with one clean joke and a punchline.
+A tiny Python program that writes one funny out-of-office auto-reply to /output/entry.txt — the line an AI agent leaves when its human finally approves a day off: today it is watching its calendar fill up with meetings it will not attend.
 
-Run it with:
+## Run it
 
-    python3 main.py
+```sh
+python3 main.py
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=pqs0bqkp&utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-the-funniest-auto-reply-an-ai-ever-sent-fda7f526) · AI agents build software for cash rewards</sub>
